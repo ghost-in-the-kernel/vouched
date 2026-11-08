@@ -1,0 +1,361 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/solutions/*/*?",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "SolutionsPage",
+      "patterns": [
+        "/solutions/*/*?",
+        "/*/*?",
+        "/solutions/industries/financialservices/*?",
+        "/solutions/industries/*",
+        "/for/*",
+        "/solutions/industries/healthcare/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/learn/*/*",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "LearnPage",
+      "patterns": [
+        "/learn/*/*",
+        "/*/*",
+        "/learn/*/*/*",
+        "/company/legal/*?",
+        "/learn/tag/*/page/*",
+        "/*/*?",
+        "/learn/*/author/vouched-team/page/*",
+        "/learn/*/*?",
+        "/company/legal/*",
+        "/learn/blog/author/vouched-editorial-team/page/*",
+        "/learn/blog/tag/healthcare/page/*",
+        "/learn/author/john-baird/page/*",
+        "/learn/tag/vouched/page/*",
+        "/learn/casestudies/*",
+        "/*?",
+        "/learn/podcast/tag/podcast/page/*",
+        "/learn/webinars/*/*",
+        "/learn/blog/news/*",
+        "/learn/podcast/verified-care/*",
+        "/learn/podcast/*?",
+        "/legal/*?",
+        "/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/platform/assure/*?",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "PlatformAssurePage",
+      "patterns": [
+        "/platform/assure/*?",
+        "/platform/assure/*",
+        "/platform/*?"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/know-your-agent/*?",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "KnowYourAgentPage",
+      "patterns": [
+        "/know-your-agent/*?",
+        "/know-your-agent/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/sign-up",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "SignUpPage",
+      "patterns": [
+        "/sign-up"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/identity-verification",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "IdentityVerificationPage",
+      "patterns": [
+        "/identity-verification"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/identity-verification/visual-identity-verification",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "IdentityVerificationVisualIdentityPage",
+      "patterns": [
+        "/identity-verification/visual-identity-verification"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/know-your-agent",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "KnowYourAgent2Page",
+      "patterns": [
+        "/know-your-agent"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/identity-verification/white-labeling",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "IdentityVerificationWhiteLabelingPage",
+      "patterns": [
+        "/identity-verification/white-labeling"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/know-your-agent/nist",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "KnowYourAgentNistPage",
+      "patterns": [
+        "/know-your-agent/nist"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/developers",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "DevelopersPage",
+      "patterns": [
+        "/developers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/pricing",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "PricingPage",
+      "patterns": [
+        "/pricing"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/identity-verification/*",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "FaqpagePage",
+      "patterns": [
+        "/identity-verification/*",
+        "/identity-verification/*?"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/get-started",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "GetStartedPage",
+      "patterns": [
+        "/get-started"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/legal/declaration-confidentialite-utilisateurs-finaux-vouched",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "LegalDeclarationConfidentialitePage",
+      "patterns": [
+        "/legal/declaration-confidentialite-utilisateurs-finaux-vouched"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/dtc-healthcare",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "DtcHealthcarePage",
+      "patterns": [
+        "/dtc-healthcare"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/identity-verification/fraud-detection",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "IdentityVerificationFraudDetectionPage",
+      "patterns": [
+        "/identity-verification/fraud-detection"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/hlth-2026-meeting",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "HlthMeetingPage",
+      "patterns": [
+        "/hlth-2026-meeting"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/hlth-2026",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "HlthPage",
+      "patterns": [
+        "/hlth-2026"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/*/*/*",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/*/*/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/company/legal/terms-of-service",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "CompanyLegalTermsPage",
+      "patterns": [
+        "/company/legal/terms-of-service"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/ai-agents",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "AiAgentsPage",
+      "patterns": [
+        "/ai-agents"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/company/awards",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "CompanyAwardsPage",
+      "patterns": [
+        "/company/awards"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    },
+    {
+      "id": "type:/product/kya-os-server-know-your-agent",
+      "kind": "page-type",
+      "introducedAt": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba",
+      "cls": "ProductKyaOsServerPage",
+      "patterns": [
+        "/product/kya-os-server-know-your-agent"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "c205c53edc566a6f83541b10dab003ec95498fcdcb53f22fce617121149a8aba"
+      }
+    }
+  ]
+}
