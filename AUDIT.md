@@ -2,7 +2,7 @@
 
 252 pages of `https://www.vouched.id`, read on 2026-11-08 by Suite Builder's crawler in a real browser, logged out, as a first-time visitor sees them. Nothing was sent, bought or signed in to. This review reads the public site as it is served. It also observes the site's own security guards, as a visitor's browser sees them. It sends nothing and attacks nothing.
 
-## Links that need a look (9)
+## Links that need a look (4)
 
 Each of these links answered an error or did not answer. A person is to look at every one, whatever the site means by it: nothing here is cleared by a rule. A link leaves this list only when the team lists it, with the status it answers, in the suite's expected-links block.
 
@@ -10,13 +10,8 @@ Each of these links answered an error or did not answer. A person is to look at 
 - `/know-your-agent-2?hsLang=en` answered 404; linked from /ai-agents, /company/awards, /product/kya-os-server-know-your-agent; broken (SITE-02)
 - `/news/tag/vouched-news/` answered 404; linked from /learn/news/vouched-helps-healthcare-providers-rapidly-improve-digital-offerings; broken (SITE-02)
 - `/news/tag/identity-verification/` answered 404; linked from /learn/blog/news/4-ways-to-prevent-medical-identity-theft, /learn/news/enhanced-ssn-boosts-revenue-security; broken (SITE-02)
-- `https://www.businesswire.com/news/home/20220420005041/en` no answer in time, asked twice; linked from /for/reset-a-password, /solutions/health-systems/epic, /for/recover-an-account, /solutions/health-systems/help-desk, /solutions/health-systems/patient-access and 1 more; broken (SITE-33)
-- `https://identitymanagementinstitute.org/biometric-authentication-benefits-and-risks/` answered 520, asked twice; linked from /learn/blog/conclusion-biometric-authentication; broken (SITE-33)
-- `https://www.businesswire.com/news/home/20250320722273/en/Vouched-Named-Best-Identity-Verification-Solution-in-2025-FinTech-Breakthrough-Awards-Program` no answer in time, asked twice; linked from /, /know-your-agent, /company/awards; broken (SITE-33)
-- `https://www.businesswire.com/` no answer in time, asked twice; linked from /learn/news/vouched-the-ai-experts-on-identity-verification-won-seattles-startup-of-the-year-from-hackernoon-and-asked-chatgpt-to-generate-this-self-deprecating-news-release, /learn/vouched-now-available-for-epiccare-link, /learn/securing-ai-agents-vouched-s-new-know-your-agent-solution; broken (SITE-33)
-- `https://www.businesswire.com/news/home/20220710005013/en` no answer in time, asked twice; linked from /solutions/industries/ecommerce; broken (SITE-33)
 
-**6 major, 9 minor.** Major: lets a visitor or a search engine down now. Minor: worth fixing. Info: said for the record; counts against nothing. Each finding lists every page the read saw it on; the read is a sample of a big site, so a finding can reach further than it lists.
+**3 major, 11 minor, 1 info.** Major: lets a visitor or a search engine down now. Minor: worth fixing. Info: said for the record; counts against nothing. Each finding lists every page the read saw it on; the read is a sample of a big site, so a finding can reach further than it lists.
 
 ## What this review checked
 
@@ -74,7 +69,61 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
-## major SITE-20 15 scripts, style sheets and data requests on 15 pages failed to load
+
+## major SITE-12 5 pages tell search engines the real page is somewhere it is not
+
+**Why it matters.** A canonical link tells Google which address is the real page; one naming an error, a redirect or another site can drop the page from search results altogether.
+
+**Likely fix.** Point each page's canonical link at its own final address \(or at the page it truly copies\).
+
+<details open>
+<summary>5 pages</summary>
+
+- `/learn/news/vouched-unveils-ai-driven-identity-verificati-ing-security-to-boost-sales?hsLang=en` canonical names another site: `https://www.prnewswire.com/news-releases/vouched-unveils-ai-driven-identity-verification-solution-for-automotive-sector-accelerating-onboarding-and-fortifying-security-to-boost-sales-301980984.html?tc=eml_cleartime`
+- `/learn/news/vouched-the-ai-experts-on-identity-verification-won-seattles-startup-of-the-year-from-hackernoon-and-asked-chatgpt-to-generate-this-self-deprecating-news-release` canonical names another site: `https://www.businesswire.com/news/home/20240212855690/en/Vouched-the-AI-Experts-on-Identity-Verification-Won-Seattle%E2%80%99s-Startup-of-the-Year-from-Hackernoon-and-Asked-ChatGPT-to-Generate-this-Self-Deprecating-News-Release`
+- `/learn/news/ceo-of-vouched-speaks-on-community-bank-opportunities-and-fintech-partnerships` canonical names another site: `https://www.bankingexchange.com/news-feed/item/10063-ceo-of-vouched-speaks-on-community-bank-opportunities-and-fintech-partnerships`
+- `/learn/news/vouched-wins-2023-ai-breakthrough-award-for-best-overall-biometrics-solution?hsLang=en` canonical names another site: `https://www.prnewswire.com/news-releases/vouched-wins-2023-ai-breakthrough-award-for-best-overall-biometrics-solution-301855831.html`
+- `/learn/news/vouched-appoints-identity-verification-industry-veteran-david-otoole-as-vice-president-of-revenue-growth-and-customer-success` canonical names another site: `https://www.prnewswire.com/news-releases/vouched-appoints-identity-verification-industry-veteran-david-otoole-as-vice-president-of-revenue-growth-and-customer-success-301956416.html`
+
+</details>
+
+
+## major SITE-02 4 broken links: the site links to addresses that answer an error
+
+**Why it matters.** A visitor who follows one of these links reaches an error instead of the page promised.
+
+**Likely fix.** Point each link at a page that exists, or bring the page back \(or redirect its old address to where it went\).
+
+<details open>
+<summary>4 pages</summary>
+
+- `/kya-interest?hsLang=en` answered 404; linked from /ai-agents
+- `/know-your-agent-2?hsLang=en` answered 404; linked from /ai-agents, /company/awards, /product/kya-os-server-know-your-agent
+- `/news/tag/vouched-news/` answered 404; linked from /learn/news/vouched-helps-healthcare-providers-rapidly-improve-digital-offerings
+- `/news/tag/identity-verification/` answered 404; linked from /learn/blog/news/4-ways-to-prevent-medical-identity-theft, /learn/news/enhanced-ssn-boosts-revenue-security
+
+</details>
+
+
+## major SITE-07 6 links and buttons on 3 pages have nothing for a screen reader to say
+
+**Why it matters.** A blind visitor hears only "link" or "button", with no idea where it goes or what it does; accessibility law \(the ADA, the European Accessibility Act\) counts it, and so do automated accessibility audits.
+
+**Likely fix.** Give each one words: visible text, an aria-label, or an alt on the image inside it \(an icon link to a cart: aria-label="Cart"\).
+
+<details open>
+<summary>3 pages</summary>
+
+- `/learn/podcast/why-ai-agents-need-their-own-identity` 2 links and buttons: \`\<a `` href="https://open.spotify.com/episode/5pi81bNtRi2AYQhov…` `` and 1 more
+- `/learn/podcast/ai-agents-identity-the-future-of-saas` 2 links and buttons: \`\<a `` href="https://open.spotify.com/episode/5pi81bNtRi2AYQhov…` `` and 1 more
+- `/dtc-healthcare?hsLang=en` 2 links and buttons: \`\<a href="\#tab1"\>\`, \`\<a href="\#tab2"\>\`
+
+</details>
+
+
+## minor SITE-20 15 scripts, style sheets and data requests on 15 pages failed to load
+
+**Unconfirmed.** These requests went to other companies' hosts (Vimeo's bot challenge, SearchAtlas). Bot protection and the crawler's own network can block them when a real visitor's browser would not. Check each page in an ordinary browser before changing anything.
 
 **Why it matters.** A script or style sheet that does not load leaves part of the page unstyled or not working: a menu that does not open, a button that does nothing, a list that never fills. Visitors see it; nothing tells the site's owner.
 
@@ -101,57 +150,10 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
-## major SITE-33 5 links to other sites lead nowhere: the pages are gone
 
-**Why it matters.** Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.
+## minor SITE-21 The site's own scripts throw 8 errors on 4 pages
 
-**Likely fix.** Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops.
-
-<details open>
-<summary>5 pages</summary>
-
-- `https://www.businesswire.com/news/home/20220420005041/en` no answer in time, asked twice; linked from /for/reset-a-password, /solutions/health-systems/epic, /for/recover-an-account, /solutions/health-systems/help-desk, /solutions/health-systems/patient-access and 1 more
-- `https://identitymanagementinstitute.org/biometric-authentication-benefits-and-risks/` answered 520, asked twice; linked from /learn/blog/conclusion-biometric-authentication
-- `https://www.businesswire.com/news/home/20250320722273/en/Vouched-Named-Best-Identity-Verification-Solution-in-2025-FinTech-Breakthrough-Awards-Program` no answer in time, asked twice; linked from /, /know-your-agent, /company/awards
-- `https://www.businesswire.com/` no answer in time, asked twice; linked from /learn/news/vouched-the-ai-experts-on-identity-verification-won-seattles-startup-of-the-year-from-hackernoon-and-asked-chatgpt-to-generate-this-self-deprecating-news-release, /learn/vouched-now-available-for-epiccare-link, /learn/securing-ai-agents-vouched-s-new-know-your-agent-solution
-- `https://www.businesswire.com/news/home/20220710005013/en` no answer in time, asked twice; linked from /solutions/industries/ecommerce
-
-</details>
-
-## major SITE-12 5 pages tell search engines the real page is somewhere it is not
-
-**Why it matters.** A canonical link tells Google which address is the real page; one naming an error, a redirect or another site can drop the page from search results altogether.
-
-**Likely fix.** Point each page's canonical link at its own final address \(or at the page it truly copies\).
-
-<details open>
-<summary>5 pages</summary>
-
-- `/learn/news/vouched-unveils-ai-driven-identity-verificati-ing-security-to-boost-sales?hsLang=en` canonical names another site: `https://www.prnewswire.com/news-releases/vouched-unveils-ai-driven-identity-verification-solution-for-automotive-sector-accelerating-onboarding-and-fortifying-security-to-boost-sales-301980984.html?tc=eml_cleartime`
-- `/learn/news/vouched-the-ai-experts-on-identity-verification-won-seattles-startup-of-the-year-from-hackernoon-and-asked-chatgpt-to-generate-this-self-deprecating-news-release` canonical names another site: `https://www.businesswire.com/news/home/20240212855690/en/Vouched-the-AI-Experts-on-Identity-Verification-Won-Seattle%E2%80%99s-Startup-of-the-Year-from-Hackernoon-and-Asked-ChatGPT-to-Generate-this-Self-Deprecating-News-Release`
-- `/learn/news/ceo-of-vouched-speaks-on-community-bank-opportunities-and-fintech-partnerships` canonical names another site: `https://www.bankingexchange.com/news-feed/item/10063-ceo-of-vouched-speaks-on-community-bank-opportunities-and-fintech-partnerships`
-- `/learn/news/vouched-wins-2023-ai-breakthrough-award-for-best-overall-biometrics-solution?hsLang=en` canonical names another site: `https://www.prnewswire.com/news-releases/vouched-wins-2023-ai-breakthrough-award-for-best-overall-biometrics-solution-301855831.html`
-- `/learn/news/vouched-appoints-identity-verification-industry-veteran-david-otoole-as-vice-president-of-revenue-growth-and-customer-success` canonical names another site: `https://www.prnewswire.com/news-releases/vouched-appoints-identity-verification-industry-veteran-david-otoole-as-vice-president-of-revenue-growth-and-customer-success-301956416.html`
-
-</details>
-
-## major SITE-02 4 broken links: the site links to addresses that answer an error
-
-**Why it matters.** A visitor who follows one of these links reaches an error instead of the page promised.
-
-**Likely fix.** Point each link at a page that exists, or bring the page back \(or redirect its old address to where it went\).
-
-<details open>
-<summary>4 pages</summary>
-
-- `/kya-interest?hsLang=en` answered 404; linked from /ai-agents
-- `/know-your-agent-2?hsLang=en` answered 404; linked from /ai-agents, /company/awards, /product/kya-os-server-know-your-agent
-- `/news/tag/vouched-news/` answered 404; linked from /learn/news/vouched-helps-healthcare-providers-rapidly-improve-digital-offerings
-- `/news/tag/identity-verification/` answered 404; linked from /learn/blog/news/4-ways-to-prevent-medical-identity-theft, /learn/news/enhanced-ssn-boosts-revenue-security
-
-</details>
-
-## major SITE-21 The site's own scripts throw 8 errors on 4 pages
+**Unconfirmed.** Each error is "A network error occurred" on a podcast page, which usually comes from an embedded player failing to reach its host from the crawler's network. Check each page's console in an ordinary browser before changing anything.
 
 **Why it matters.** An error nothing catches stops the script that threw it: whatever it was doing \(a form's checks, a cart, tracking\) is left undone. Visitors never report it; it is seen only in the browser's console.
 
@@ -167,20 +169,6 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
-## major SITE-07 6 links and buttons on 3 pages have nothing for a screen reader to say
-
-**Why it matters.** A blind visitor hears only "link" or "button", with no idea where it goes or what it does; accessibility law \(the ADA, the European Accessibility Act\) counts it, and so do automated accessibility audits.
-
-**Likely fix.** Give each one words: visible text, an aria-label, or an alt on the image inside it \(an icon link to a cart: aria-label="Cart"\).
-
-<details open>
-<summary>3 pages</summary>
-
-- `/learn/podcast/why-ai-agents-need-their-own-identity` 2 links and buttons: \`\<a `` href="https://open.spotify.com/episode/5pi81bNtRi2AYQhov…` `` and 1 more
-- `/learn/podcast/ai-agents-identity-the-future-of-saas` 2 links and buttons: \`\<a `` href="https://open.spotify.com/episode/5pi81bNtRi2AYQhov…` `` and 1 more
-- `/dtc-healthcare?hsLang=en` 2 links and buttons: \`\<a href="\#tab1"\>\`, \`\<a href="\#tab2"\>\`
-
-</details>
 
 ## minor SITE-03 59 of the site's own links redirect before they arrive
 
@@ -253,6 +241,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
+
 ## minor SITE-17 37 pages share one
 
 **Why it matters.** Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.
@@ -302,6 +291,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
+
 ## minor SITE-28 The sitemap lists 5 addresses that are broken or moved
 
 **Why it matters.** A sitemap tells search engines every page to index, and how fresh each is; without one they find pages only by following links, and one listing wrong addresses spends their visits on errors.
@@ -319,6 +309,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
+
 ## minor SITE-13 7 images on 4 pages have no alt text
 
 **Why it matters.** A screen reader reads the file name instead, or nothing; search engines lose the words that say what the image shows.
@@ -335,6 +326,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
+
 ## minor SITE-16 26 links on 3 pages point to a part of the page that is not there
 
 **Why it matters.** A visitor clicks and nothing happens: the link names a \#part no element on the page has.
@@ -349,6 +341,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 - `/company/legal/end-user-privacy-statement?hsLang=en` 8 links: \`\<a href="\#information-we-collect"\>\`, \`\<a href="\#categories-of-personal-information"\>\`, \`\<a href="\#how-we-disclose-the-information-we-collect"\>\`, \`\<a href="\#security"\>\`, \`\<a href="\#our-lawful-bases-for-processing"\>\` and 3 more
 
 </details>
+
 
 ## minor SITE-18 3 addresses go through a chain of redirects
 
@@ -365,6 +358,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
+
 ## minor SITE-24 2 security headers no page sends
 
 **Why it matters.** Each header closes a door attackers use \(a downgrade to http, a script slipped in, the site framed in another to trick a click\). Security reviews and compliance checklists ask for them, and they cost a line of server configuration.
@@ -379,6 +373,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
+
 ## minor SITE-35 Requests to 1 host of other sites failed during the crawl, as seen from the crawler's machine and network
 
 **Why it matters.** A script on the page asked another site's host for data \(a third party's logging, analytics or a widget\) and got an error or no answer. This was seen from the crawler's own machine and network only: an ad blocker, the region, DNS filtering or the crawler's own network can cause the same failure, and it may not fail for real visitors. The crawl cannot tell whether a page needs the answer. Where the crawl looked the name up from here, the line says so; "does not resolve" is stronger than "the requ…
@@ -392,6 +387,7 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 
 </details>
 
+
 ## minor SITE-29 The site has no security.txt: someone who finds a hole has no way to report it
 
 **Why it matters.** Researchers who find a security problem look for /.well-known/security.txt to know whom to tell \(RFC 9116\); without it they may not report it, or report it publicly.
@@ -404,5 +400,25 @@ Not confirmed: the crawl file records what such a check saw only when it saw som
 - `/.well-known/security.txt` answered 404
 
 </details>
+
+## info SITE-33 5 links to other sites did not answer the crawler (unconfirmed)
+
+**Unconfirmed.** Business Wire and similar news sites block or slow automated clients, so a timeout seen by a crawler is not proof a link is dead. Open each in an ordinary browser before changing anything.
+
+**Why it matters.** Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.
+
+**Likely fix.** Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops.
+
+<details open>
+<summary>5 pages</summary>
+
+- `https://www.businesswire.com/news/home/20220420005041/en` no answer in time, asked twice; linked from /for/reset-a-password, /solutions/health-systems/epic, /for/recover-an-account, /solutions/health-systems/help-desk, /solutions/health-systems/patient-access and 1 more
+- `https://identitymanagementinstitute.org/biometric-authentication-benefits-and-risks/` answered 520, asked twice; linked from /learn/blog/conclusion-biometric-authentication
+- `https://www.businesswire.com/news/home/20250320722273/en/Vouched-Named-Best-Identity-Verification-Solution-in-2025-FinTech-Breakthrough-Awards-Program` no answer in time, asked twice; linked from /, /know-your-agent, /company/awards
+- `https://www.businesswire.com/` no answer in time, asked twice; linked from /learn/news/vouched-the-ai-experts-on-identity-verification-won-seattles-startup-of-the-year-from-hackernoon-and-asked-chatgpt-to-generate-this-self-deprecating-news-release, /learn/vouched-now-available-for-epiccare-link, /learn/securing-ai-agents-vouched-s-new-know-your-agent-solution
+- `https://www.businesswire.com/news/home/20220710005013/en` no answer in time, asked twice; linked from /solutions/industries/ecommerce
+
+</details>
+
 
 Read by Suite Builder's crawler, which identifies itself in its User-Agent and obeys robots.txt.
